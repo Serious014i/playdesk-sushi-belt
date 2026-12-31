@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <title>Sushi Belt</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script src="./sandbox-shim.js"></script>
+</head>
+<body>
+  <div id="app">
+    <canvas id="game"></canvas>
+    <div id="hud">
+      <div class="hud-left">
+        <div class="pill"><span class="lbl">TIPS</span><span id="scoreVal">$0</span></div>
+        <div class="pill"><span class="lbl">SERVED</span><span id="srvVal">0</span></div>
+        <div class="pill"><span class="lbl">LIVES</span><span id="hpVal">3</span></div>
+      </div>
+      <div class="hud-right">
+        <div class="pill"><span class="lbl">BEST</span><span id="bestVal">$0</span></div>
+        <button id="muteBtn" class="icon-btn" type="button">SFX</button>
+      </div>
+    </div>
+    <div id="dishBar"></div>
+    <div id="overlay" class="overlay">
+      <div class="card">
+        <h1 id="ovTitle">SUSHI BELT</h1>
+        <p id="ovSub">Run a midnight neon sushi bar! Tap the matching dish button to launch plates onto the belt and serve hungry guests before their patience runs out.</p>
+        <div class="controls-hint">Click / Tap Dish Buttons or Keys 1-4 to Serve Orders</div>
+        <div class="btn-row">
+          <button id="playBtn" class="btn primary" type="button">OPEN BAR</button>
+          <button id="adBtn" class="btn gold hidden" type="button">EXTRA SHIFT (AD)</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="./ads.js"></script>
+  <script src="./game.js"></script>
+</body>
+</html>
